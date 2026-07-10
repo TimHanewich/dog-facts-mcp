@@ -1,5 +1,13 @@
 # Dog Facts MCP Server
 
+![pic](https://i.imgur.com/5oqqegx.png)
+
+## How to Run This
+1. `git clone` it
+2. Navigate to `src` folder
+3. `dotnet run`
+4. It will be served on port `5005`, accessible via [Streamable HTTP](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http). Open the [MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector) to test it out!
+
 ## How I Built This
 Step 1: create new web server (ASP.NET)
 
@@ -26,5 +34,5 @@ Step 3: Set up your project like mine!
 Run this command below to run the MCP inspector allowing you to "explore" the capabilities of the MCP server:
 
 ```
-npx @modelcontextprotocol/inspector http://localhost:3001/sse
+npx @modelcontextprotocol/inspector
 ```
