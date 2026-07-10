@@ -10,7 +10,7 @@ namespace DogFactsMCP
             var builder = WebApplication.CreateBuilder(args);
             builder.Services.AddMcpServer(options =>
             {
-                options.ProtocolVersion = "2024-11-05";
+                //options.ProtocolVersion = "2024-11-05";    //If needing to specify a protocol version, specify here
             })
             .WithHttpTransport(options =>
             {
