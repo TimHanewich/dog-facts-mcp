@@ -21,7 +21,7 @@ Step 2: add MCP Server package
 dotnet add package ModelContextProtocol.AspNetCore
 ```
 
-Use the `ModelContextProtocol.AspNetCore`, not `ModelContextProtocol` for HTTP-based servers using ASP.NET Core. The standard `ModelContextProtocol` is for **stdio** communication with it (running locally and communicated with by a host).
+Use the [`ModelContextProtocol.AspNetCore`](https://www.nuget.org/packages/ModelContextProtocol.AspNetCore), not [`ModelContextProtocol`](https://www.nuget.org/packages/ModelContextProtocol) for HTTP-based servers using ASP.NET Core. The standard `ModelContextProtocol` is for **stdio** communication with it (running locally and communicated with by a host).
 
 Step 3: Set up your project like mine!
 - Copy + Paste the [Program.cs](./src/Program.cs)
