@@ -37,5 +37,12 @@ Run this command below to run the MCP inspector allowing you to "explore" the ca
 npx @modelcontextprotocol/inspector
 ```
 
+## Using this as a Template Project
+```
+mkdir my-mcp-project
+cd my-mcp-project
+npx degit TimHanewich/dog-facts-mcp/src
+```
+
 ## Using this MCP Server in Copilot Studio
 Check out [copilot-studio.md](./copilot-studio.md)!
