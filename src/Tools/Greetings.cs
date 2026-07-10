@@ -10,7 +10,7 @@ namespace DogFactsMCP
         [McpServerTool(Name = "say_hello"), Description("Greet the user by name.")]
         public static string SayHello(string name)
         {
-            return "Hello, " + name;
+            return "Woof woof, " + name + "!";
         }
     }
 }
