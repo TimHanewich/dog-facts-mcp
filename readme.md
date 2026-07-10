@@ -36,3 +36,9 @@ Run this command below to run the MCP inspector allowing you to "explore" the ca
 ```
 npx @modelcontextprotocol/inspector
 ```
+
+## Tools not Discoverable through Copilot Studio
+![issue](https://i.imgur.com/hfNdz99.png)
+
+- From [here](https://community.powerplatform.com/forums/thread/details/?threadid=e755730e-bc48-f111-bec7-000d3a54c8ca)
+- Copilot Studio supported MCP version: 2024-11-05
