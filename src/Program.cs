@@ -21,7 +21,7 @@ namespace DogFactsMCP
 
             app.MapMcp();
 
-            app.Run("http://0.0.0.0:5005");
+            app.Run("http://0.0.0.0:5005"); //important: bind to 0.0.0.0 so it is accessible on the public network (NOT localhost)
         }
     }
 }
