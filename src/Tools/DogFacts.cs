@@ -7,7 +7,7 @@ namespace DogFactsMCP
     [McpServerToolType]
     public static class DogFacts
     {
-        [McpServerTool(Name = "get_dog_fact")]
+        [McpServerTool(Name = "get_dog_fact"), Description("Product a random dog fact.")]
         public static string GetDogFact()
         {
             string[] dogFacts = new string[]
