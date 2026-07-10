@@ -21,7 +21,7 @@ namespace DogFactsMCP
 
             app.MapMcp();
 
-            app.Run("http://localhost:3001");
+            app.Run("http://localhost:3003");
         }
     }
 }
